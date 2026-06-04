@@ -1,0 +1,15 @@
+targets:
+  $default:
+    builders:
+      riverpod_generator:
+        generate_for:
+          - lib/**_providers.dart
+          - lib/core/providers/**.dart
+          - lib/core/theme/**_providers.dart
+          - lib/core/localization/**_providers.dart
+          - lib/features/auth/presentation/controllers/**.dart
+          - lib/features/tasks/data/providers/**.dart
+          - lib/features/tasks/presentation/controllers/**.dart
+          - lib/features/notes/data/providers/**.dart
+          - lib/features/ai/presentation/controllers/**.dart
+          - lib/features/ai/presentation/providers/**.dart
